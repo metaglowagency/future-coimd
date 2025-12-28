@@ -1,0 +1,7 @@
+{
+  "name": "SPC — The Future of Shopping",
+  "description": "A premium Web3 shopping ecosystem where real-world purchases become digital assets. Earn SPC, unlock global drops, and join the next generation of brand loyalty.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
